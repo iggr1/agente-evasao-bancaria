@@ -1,0 +1,157 @@
+[
+  {
+    "entrada": {
+      "CreditScore": 585,
+      "Geography": "France",
+      "Gender": "Male",
+      "Age": 36,
+      "Tenure": 7,
+      "Balance": 0.0,
+      "NumOfProducts": 2,
+      "HasCrCard": 1,
+      "IsActiveMember": 0,
+      "EstimatedSalary": 94283.09
+    },
+    "transformada": [
+      -0.680735393748446,
+      -0.2799319620189817,
+      0.6847228671904925,
+      -1.2260588112551243,
+      0.8088303613464911,
+      0.6410419208351961,
+      -1.0302059992679113,
+      -0.09502138348333888,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "probabilidade": 0.0173225560586182,
+    "classe": 0
+  },
+  {
+    "entrada": {
+      "CreditScore": 525,
+      "Geography": "Germany",
+      "Gender": "Male",
+      "Age": 33,
+      "Tenure": 4,
+      "Balance": 131023.76,
+      "NumOfProducts": 2,
+      "HasCrCard": 0,
+      "IsActiveMember": 0,
+      "EstimatedSalary": 55072.93
+    },
+    "transformada": [
+      -1.3019151758845888,
+      -0.5649345958990805,
+      -0.35097063583918053,
+      0.8771134308753196,
+      0.8088303613464911,
+      -1.5599603824616144,
+      -1.0302059992679113,
+      -0.7789409990941224,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "probabilidade": 0.06732673304822989,
+    "classe": 0
+  },
+  {
+    "entrada": {
+      "CreditScore": 557,
+      "Geography": "Spain",
+      "Gender": "Female",
+      "Age": 40,
+      "Tenure": 4,
+      "Balance": 0.0,
+      "NumOfProducts": 2,
+      "HasCrCard": 0,
+      "IsActiveMember": 1,
+      "EstimatedSalary": 105433.53
+    },
+    "transformada": [
+      -0.970619292078646,
+      0.10007154982114991,
+      -0.35097063583918053,
+      -1.2260588112551243,
+      0.8088303613464911,
+      -1.5599603824616144,
+      0.9706796511674592,
+      0.09946914240819298,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "probabilidade": 0.053366320922054795,
+    "classe": 0
+  },
+  {
+    "entrada": {
+      "CreditScore": 639,
+      "Geography": "Spain",
+      "Gender": "Male",
+      "Age": 34,
+      "Tenure": 5,
+      "Balance": 139393.19,
+      "NumOfProducts": 2,
+      "HasCrCard": 0,
+      "IsActiveMember": 0,
+      "EstimatedSalary": 33950.08
+    },
+    "transformada": [
+      -0.12167358982591753,
+      -0.46993371793904753,
+      -0.005739468162622887,
+      1.011458170016173,
+      0.8088303613464911,
+      -1.5599603824616144,
+      -1.0302059992679113,
+      -1.1473743707662665,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "probabilidade": 0.06482526303568265,
+    "classe": 0
+  },
+  {
+    "entrada": {
+      "CreditScore": 640,
+      "Geography": "Spain",
+      "Gender": "Female",
+      "Age": 34,
+      "Tenure": 3,
+      "Balance": 77826.8,
+      "NumOfProducts": 1,
+      "HasCrCard": 1,
+      "IsActiveMember": 1,
+      "EstimatedSalary": 168544.85
+    },
+    "transformada": [
+      -0.11132059345698182,
+      -0.46993371793904753,
+      -0.6962018035157382,
+      0.023204417443530367,
+      -0.9102564852985486,
+      0.6410419208351961,
+      0.9706796511674592,
+      1.200282546767909,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "probabilidade": 0.13386493485326276,
+    "classe": 0
+  }
+]

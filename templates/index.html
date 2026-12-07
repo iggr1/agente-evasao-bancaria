@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Evasão bancária | UNOESC</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='chat.js') }}" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div class="brand"><div class="mark" aria-hidden="true">↗</div><div><p>UNOESC · Inteligência Artificial</p><h1>Evasão bancária</h1></div></div>
+    <button id="reset" type="button" class="secondary">Nova conversa</button>
+  </header>
+  <section class="suggestions" aria-label="Sugestões de perguntas">
+    <button type="button">Qual é a taxa de evasão por país?</button>
+    <button type="button">Quais são os limites da previsão?</button>
+    <button type="button">Quero estimar o risco de um cliente</button>
+  </section>
+  <section id="log" role="log" aria-live="polite" aria-label="Conversa">
+    <article class="message"><strong>Agente</strong><p>Faça perguntas sobre o conjunto de dados do Kaggle ou descreva um perfil para estimar o risco de evasão com a MLP.</p></article>
+  </section>
+  <form id="compose">
+    <label class="sr" for="message">Sua mensagem</label>
+    <textarea id="message" rows="2" maxlength="1200" placeholder="Escreva uma pergunta sobre os dados ou o modelo" required></textarea>
+    <button id="submit" type="submit">Enviar</button>
+  </form>
+  <footer>Dados históricos do Kaggle. Use perfis hipotéticos e evite informar dados pessoais.</footer>
+</main>
+</body>
+</html>

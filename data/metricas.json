@@ -1,0 +1,25 @@
+{
+  "modelo": "MLP",
+  "versao_sklearn": "1.6.1",
+  "linhas": 10000,
+  "treino": 8000,
+  "teste": 2000,
+  "cv_f1": 0.5509785861043944,
+  "parametros": {
+    "modelo__activation": "relu",
+    "modelo__alpha": 0.0001,
+    "modelo__hidden_layer_sizes": [
+      64
+    ]
+  },
+  "acuracia": 0.863,
+  "precisao": 0.7472118959107806,
+  "recall": 0.49385749385749383,
+  "f1": 0.5946745562130178,
+  "auc": 0.860820759125844,
+  "especificidade": 0.9573132454488387,
+  "tn": 1525,
+  "fp": 68,
+  "fn": 206,
+  "tp": 201
+}
